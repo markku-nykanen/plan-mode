@@ -1,0 +1,128 @@
+{
+  "titles": {
+    "s8": "AI&#8209;tiivistelmien näkyvyys",
+    "s9": "Avainsanat yleisesti",
+    "s10": "AI&#8209;tiivistelmät ja brändilinkit",
+    "s11": "Miten optimoida nyt?"
+  },
+  "s8": {
+    "stats": [
+      {
+        "v": "5 000",
+        "l": "avainsanaa mukana"
+      },
+      {
+        "v": "4 647",
+        "l": "tiivistelmäsanaa"
+      },
+      {
+        "v": "2 335",
+        "l": "tiivistelmälinkkiä"
+      }
+    ],
+    "cards": [
+      {
+        "tone": "lav",
+        "kicker": "Asiakas vs. kilpailija",
+        "title": "Pro Tool Reviews 56,3 %, Bob Vila 83,1 %",
+        "body": "Pro Tool Reviews nappaa 56,3 % tiivistelmävolyymistaan (1 074 300 / 1 907 700 hakua kuussa). Kärjessä on Bob Vila, 83,1 % (3 571 100 / 4 298 200), ja lähin erikoiskilpailija ToolGuyd yltää 67,9 %:iin (147 690 / 217 510). Bob Vilan nappausasteella Pro Tool Reviews saisi 510 686 hakua kuussa lisää, ToolGuydin tasolla 221 035."
+      },
+      {
+        "tone": "sky",
+        "kicker": "Katvealue",
+        "title": "833 400 hakua kuussa ilman linkkiä",
+        "body": "Pro Tool Reviewsin tiivistelmähauista 833 400 hakua kuussa (369 / 981 sanaa) jää ilman linkkiä tiivistelmässä. Näistä 660 400 hakua (268 sanaa) on laajoja tuotehakuja, kuten \"drill bit\" ja \"chop saw\", joissa sivusto näkyy vain kuvatuloksena."
+      }
+    ]
+  },
+  "s9": {
+    "panel_title": "Havainnot",
+    "notes": [
+      "Pro Tool Reviews elää hakuliikenteestä: mainos- ja affiliate-tulot syntyvät klikkauksista, joten tiivistelmän ohi mennyt haku on suoraan menetettyä tuloa.",
+      "AI-tiivistelmä näkyy 98,1 %:lla Pro Tool Reviewsin sanoista (981 / 1 000). Tiheys ei ole ansio vaan altistus: Google vastaa lähes jokaiseen näistä hauista itse.",
+      "Tiivistelmälinkkejä on yhteensä 2 335: Pro Tool Reviews 612, ToolGuyd 518, Popular Mechanics 6, Family Handyman 408 ja Bob Vila 791.",
+      "Popular Mechanics, Family Handyman ja Bob Vila ovat yleisjulkaisijoita, joiden sanat ovat pääosin työkaluaiheen ulkopuolelta (esim. \"meta glasses\", \"mold\", \"ninja\"). Määrät eivät ole vertailukelpoisia, nappausasteet ovat.",
+      "Brändihakuja (\"pro tool reviews\") ei ole mitattujen sanojen joukossa lainkaan: näkyvyys on kokonaan geneeristen tuote- ja vertailuhakujen varassa."
+    ],
+    "stat": {
+      "v": "1 907 700",
+      "l": "Pro Tool Reviews tiivistelmävolyymi / kk"
+    },
+    "chart_title": "Avainsanat ja AI&#8209;tiivistelmät brändeittäin",
+    "series": [
+      "Kaikki avainsanat",
+      "AI-tiivistelmäsanat",
+      "AI-tiivistelmälinkit"
+    ],
+    "kpis": [
+      {
+        "v": "3/5",
+        "l": "Pro Tool Reviews sija volyymin nappauksessa"
+      },
+      {
+        "v": "56,3 %",
+        "l": "Pro Tool Reviews napattu osuus"
+      },
+      {
+        "v": "35 073 810",
+        "l": "tiivistelmävolyymi salkussa / kk"
+      }
+    ]
+  },
+  "s10": {
+    "panel_title": "Havainnot",
+    "notes": [
+      "<b>Pro Tool Reviews on sijalla 3/5 volyymin nappauksessa.</b> Se nappaa 56,3 % (1 074 300 / 1 907 700 hakua), Bob Vila 83,1 % (3 571 100 / 4 298 200) ja ToolGuyd 67,9 % (147 690 / 217 510). Kirittävää kärkeen on 510 686 hakua kuussa.",
+      "<b>Best-of-listat ovat toimiva malli.</b> /best-&hellip;-sivut nappaavat 79,9 % tiivistelmävolyymistaan (608 800 / 762 100 hakua, 271 / 347 sanaa) eli lähes Bob Vilan tason. Ryhmittely perustuu URL-rakenteeseen.",
+      "<b>Ohjeet ja yksittäiset arvostelut vuotavat.</b> How-to- ja what-is-sisällöt nappaavat 29,5 % (43 700 / 148 300), tuotearvostelut 46,6 % (170 300 / 365 100) ja vs-vertailut 51,5 % (55 700 / 108 100).",
+      "<b>Suurin aukko on laajoissa tuotehauissa.</b> 268 linkittömästä sanasta sivusto näkyy vain kuvatuloksena (660 400 hakua kuussa), esim. \"drill bit\" (31 000), \"chop saw\" (29 000) ja \"milwaukee drill\" (26 000).",
+      "100 sanassa sivusto on orgaanisessa TOP 10:ssä ilman tiivistelmälinkkiä (148 000 hakua kuussa), yhdeksässä jopa TOP 3:ssa (26 100). Luku on alaraja: mittaus näyttää vain sivuston parhaan sijoituksen tyypin, joten osa linkeistä voi jäädä laskematta.",
+      "Popular Mechanicsin 0,6 % (111 600 / 19 505 900) kertoo eri pelistä: sen näkyvyys on uutis- ja kuvatuloksissa laajoilla kuluttajahauilla, ei tiivistelmissä."
+    ],
+    "stat": {
+      "v": "56,3 %",
+      "l": "Pro Tool Reviewsin tiivistelmävolyymista napattu"
+    },
+    "chart1_title": "Tiivistelmätiheys ja näkyvyys tiivistelmissä",
+    "chart1_series": [
+      "Tiivistelmätiheys (%)",
+      "Näkyvyys tiivistelmissä (%)"
+    ],
+    "chart2_title": "Tiivistelmävolyymi vs. napattu volyymi (hakua / kk)",
+    "chart2_series": [
+      "Tiivistelmäsanojen volyymi",
+      "Napattu volyymi"
+    ]
+  },
+  "s11": {
+    "left": [
+      {
+        "lead": "Perinteinen hakukoneoptimointi on edelleen tärkeää.",
+        "body": "Google on yhä tiedon arvon välittäjä, ja hyvä sisältö ei menetä arvoaan &mdash; myös AI hakee tiedon jostain."
+      },
+      {
+        "lead": "Google on noin 90 % hausta ja ChatGPT noin 95 % AI-hausta.",
+        "body": "Optimointiin käytettävä aika kannattaa kohdistaa näihin."
+      },
+      {
+        "lead": "Tekninen optimointi korostuu.",
+        "body": "AI-botit lukevat parhaiten perinteistä HTML:ää eivätkä löydä sisältöä, jos sitä ei tarjota valmiina eli serverillä renderöitynä."
+      }
+    ],
+    "right": [
+      {
+        "lead": "Monista best-of-sivujen malli muihin sisältötyyppeihin.",
+        "body": "Best-of-listat nappaavat 79,9 % tiivistelmävolyymistaan, ohjeet 29,5 % ja arvostelut 46,6 %. Selvitetään, mikä listojen rakenteessa (tiivis vastaus alussa, testitulokset, vertailutaulukko) tuo linkin, ja viedään se ohje- ja arvostelusivuille."
+      },
+      {
+        "lead": "Rakenna vastaussivut laajoille tuotehauille.",
+        "body": "660 400 hakua kuussa on sanoissa, joissa sivusto näkyy vain kuvana. Kategoriatason oppaat (esim. poranterät, katkaisusahat, Milwaukee-porat) antaisivat tiivistelmälle sivun, johon linkittää."
+      },
+      {
+        "lead": "Seuraava askel:",
+        "body": "täysi avainsanavienti kaikille viidelle sivustolle, sivutyyppikohtainen tiivistelmäkertymä, tekninen tarkistus AI-bottien pääsystä sekä TOP 3 -sanat, joissa linkki puuttuu (9 sanaa, 26 100 hakua kuussa) nopeina korjauksina."
+      }
+    ],
+    "closing": "Lähtötaso, Pro Tool Reviews: 981 tiivistelmäsanaa, 612 tiivistelmälinkkiä, napattu volyymi 1 074 300 / 1 907 700 hakua kuussa (56,3 %)."
+  }
+}
