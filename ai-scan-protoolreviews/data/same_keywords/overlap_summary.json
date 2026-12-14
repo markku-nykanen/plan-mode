@@ -1,0 +1,70 @@
+{
+  "keyword_list_id": "1557232",
+  "scope": "US, TOP 10, 2026-12-14, the 1,000 Pro Tool Reviews keywords",
+  "pairs": [
+    {
+      "competitor": "ToolGuyd",
+      "n": 9,
+      "aio": 8,
+      "c_link": 7,
+      "p_link": 7,
+      "aio_vol": 12600,
+      "c_vol": 11000,
+      "p_vol": 10500,
+      "both": 6,
+      "only_c": 1,
+      "only_p": 1,
+      "neither": 0,
+      "c_rate": 0.873,
+      "p_rate": 0.8333
+    },
+    {
+      "competitor": "Popular Mechanics",
+      "n": 68,
+      "aio": 64,
+      "c_link": 0,
+      "p_link": 41,
+      "aio_vol": 173100,
+      "c_vol": 0,
+      "p_vol": 82200,
+      "both": 0,
+      "only_c": 0,
+      "only_p": 41,
+      "neither": 23,
+      "c_rate": 0.0,
+      "p_rate": 0.4749
+    },
+    {
+      "competitor": "Family Handyman",
+      "n": 55,
+      "aio": 51,
+      "c_link": 22,
+      "p_link": 30,
+      "aio_vol": 135000,
+      "c_vol": 41300,
+      "p_vol": 70800,
+      "both": 17,
+      "only_c": 5,
+      "only_p": 13,
+      "neither": 16,
+      "c_rate": 0.3059,
+      "p_rate": 0.5244
+    },
+    {
+      "competitor": "Bob Vila",
+      "n": 43,
+      "aio": 43,
+      "c_link": 33,
+      "p_link": 31,
+      "aio_vol": 67000,
+      "c_vol": 57600,
+      "p_vol": 33400,
+      "both": 28,
+      "only_c": 5,
+      "only_p": 3,
+      "neither": 7,
+      "c_rate": 0.8597,
+      "p_rate": 0.4985
+    }
+  ]
+}
